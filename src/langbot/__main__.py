@@ -53,7 +53,7 @@ async def main_entry(loop: asyncio.AbstractEventLoop):
 
         constants.debug_mode = True
 
-    print(asciiart)
+    # print(asciiart)  # 临时注释以绕过 Windows GBK 编码问题
 
     # Check dependencies
     from langbot.pkg.core.bootutils import deps
